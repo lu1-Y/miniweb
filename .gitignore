@@ -1,0 +1,18 @@
+# build artifacts
+build/
+miniweb
+miniweb.exe
+*.exe
+*.o
+*.d
+
+# runtime files
+*.log
+miniweb.log
+
+# editor / OS junk
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

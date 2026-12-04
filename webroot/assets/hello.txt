@@ -1,0 +1,5 @@
+Hello from miniweb!
+
+This file is served as text/plain; charset=utf-8 by the MIME mapper.
+Try requesting a file with an unknown extension to see the
+application/octet-stream fallback.

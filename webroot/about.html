@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About - miniweb</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="card">
+    <span class="badge">about</span>
+    <h1>About miniweb</h1>
+    <p class="lead">A small, readable HTTP/1.1 server built to show how sockets, threads and file serving fit together.</p>
+    <ul>
+      <li>Main thread <code>accept()</code>s, a fixed pool of workers handles requests</li>
+      <li><code>GET</code> only; everything else gets <code>405</code></li>
+      <li>Static files with MIME mapping and <code>Content-Length</code></li>
+      <li>Directory listing when no <code>index.html</code> is present</li>
+      <li>Path-traversal protection using decoded-path checks plus <code>realpath()</code> confinement</li>
+      <li>Structured access log and graceful <code>Ctrl+C</code> shutdown</li>
+    </ul>
+    <p><a href="/">Back home</a></p>
+  </main>
+</body>
+</html>
